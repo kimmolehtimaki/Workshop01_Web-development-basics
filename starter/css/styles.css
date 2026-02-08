@@ -1,0 +1,199 @@
+/* =================================
+   CSS Styles for Workshop 01
+   ================================= */
+
+/* TODO Task 2: Add your general styles here */
+
+/* Reset and Base Styles */
+* {
+    /* Add your reset styles here (margin, padding, box-sizing) */
+    margin: 2px;
+    padding: 0;
+}
+
+body {
+    /* Add body styles:  font-family, background-color, color, etc. */
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: blanchedalmond;
+    color:brown;
+    margin: 0;
+    text-align: center;
+}
+
+/* TODO Task 2: Style your headings */
+h1 {
+    font-family: Courier;
+    font-weight: bold;
+}
+
+h2 {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* TODO Task 2: Style your paragraphs */
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 0.5px;
+}
+
+/* TODO Task 2: Style your images */
+img {
+    max-width: 400px;
+    max-height: 600px;
+    border: black;
+    border-radius: 50% 5% 35% 5%;
+    margin-top: 2rem;
+}
+
+/* TODO Task 3: Navigation Styles */
+nav {
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 0.5rem 1rem;
+}
+
+/* Add a color to the active/current link */
+nav a.active {
+    background-color: #04AA6D;
+    color: white;
+}
+
+nav ul {
+    /* Remove bullets and style the list */
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3rem;
+    margin: 1rem;
+    padding: 0;
+}
+
+nav li {
+    /* Display items horizontally */
+    display: inline-block;
+}
+
+nav a {
+    /* Style the links */
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+nav a:hover {
+    /* Add hover effect */
+    background-color: #ddd;
+    color: black;
+}
+
+/* Main Content Styles */
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0;
+}
+
+section {
+    /* Add spacing between sections */
+    margin: 3rem;
+}
+
+/* TODO Task 4: Form Styles */
+form {
+    background: rgba(232, 163, 60, 0.758);
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 1rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+label {
+    font-weight: 400;
+    margin-bottom: 0.4rem;
+}
+
+input,
+textarea {
+    /* Style form inputs */
+    padding: 1rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+button,
+input[type="submit"] {
+    /* Style the submit button */
+    justify-content: center;
+    margin-top: 1rem;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #4678e5;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    /* Add hover effect for button */
+    background-color: #4338ca;
+}
+
+/* Footer Styles */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ccc;
+    padding: 0.2rem;
+}
+
+footer p {
+    margin-top: 1rem;
+}
+
+/* TODO Task 5: Media Queries for Responsive Design */
+/* Tablet styles (optional) */
+@media (max-width: 768px) {
+    /* Add your tablet/mobile styles here */
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+    .form-group {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile styles */
+@media (max-width:  480px) {
+    /* Add your mobile-specific styles here */
+    img {
+        max-width: 200px;
+        max-height: 300px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}
